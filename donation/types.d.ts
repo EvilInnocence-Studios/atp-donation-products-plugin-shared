@@ -5,7 +5,7 @@ export declare interface IDonation {
     userId: string;
     amount: number;
     productId: string;
-    orderId: string;
+    orderId: string | null;
     createdAt: string;
     status: "pending" | "completed";
     transactionId: string;
